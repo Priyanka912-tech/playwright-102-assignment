@@ -7,7 +7,7 @@ cacheDirectories:
     - node_modules
 cacheKey: '{{ checksum "package-lock.json" }}'
 captureScreenRecordingForScenarios: false
-codeDirectory: playwright-101-Final
+codeDirectory: playwright-102-main
 collectLocalGitData: true
 combineTasksInMatrixMode: true
 concurrency: 2
@@ -53,6 +53,7 @@ framework:
             captureContent: false
             excludeHosts: []
             includeHosts: []
+        orientation: ""
         otherApps: []
         platformName: ""
         playwrightRD: false
@@ -110,7 +111,7 @@ globalPre:
     type: ""
     workingDirectory: ""
     yamlPath: null
-jobID: df5c7812-1f02-4895-b8d5-01df2d4b3f6a
+jobID: 24430aa4-6a4d-42ec-bae2-b64bc76163cf
 jobLabel:
     - playwright-typescript
     - win
@@ -161,7 +162,7 @@ preDirectives:
     shell: ""
     workingDirectory: ""
 project:
-    id: 01KE4W3DS164KFS3E5QEEHMXSV
+    id: 01KTPS6NNACH6ZPE0ASCY6Q110
     name: LambdaTest Default Project
     type: custom
 projectpath: ""
@@ -179,7 +180,6 @@ sourcePayload:
     verifySSL: true
 sprofilePath: ""
 storageType: ""
-testDiscoveryResultV3: []
 testSuites:
     - npx playwright test $methods --config=./playwright.config.ts --project=$ltProject
 testType: playwright
@@ -204,7 +204,7 @@ uploadArtifacts:
       name: Playwright-HTML-Report
       path:
         - playwright-report/**
-user: udayrajsawant13
+user: prtn
 version: "0.1"
 waitForArtefactsUpload: false
 whiteLabelProductTag: ""
